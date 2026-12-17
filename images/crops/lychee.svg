@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dff5d8"/>
+      <stop offset="65%" stop-color="#76b868"/>
+      <stop offset="100%" stop-color="#284623"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.82" cy="0.18" r="0.45">
+      <stop offset="0%" stop-color="#fff3b0" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#fff3b0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0f2410" flood-opacity="0.32"/>
+    </filter>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58b847"/>
+      <stop offset="55%" stop-color="#2e7d32"/>
+      <stop offset="100%" stop-color="#1b4d20"/>
+    </linearGradient>
+    <linearGradient id="leafLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#84d957"/>
+      <stop offset="100%" stop-color="#338a36"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <rect width="800" height="600" fill="url(#sun)"/>
+  <circle cx="130" cy="110" r="55" fill="#ffffff" opacity="0.08"/>
+  <circle cx="670" cy="170" r="85" fill="#fef08a" opacity="0.11"/>
+  <ellipse cx="400" cy="545" rx="340" ry="70" fill="#1e3c1b" opacity="0.6"/>
+  
+    <defs>
+      <radialGradient id="lyc" cx="0.35" cy="0.3" r="0.68">
+        <stop offset="0%" stop-color="#ff6b6b"/>
+        <stop offset="55%" stop-color="#d62839"/>
+        <stop offset="100%" stop-color="#7a0e1d"/>
+      </radialGradient>
+    </defs>
+    <path d="M180 60 Q360 150 470 210" stroke="#5c4028" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <path d="M430 190 Q530 110 640 165 Q535 235 430 190Z" fill="url(#leaf)" filter="url(#sh)"/>
+    <path d="M220 95 Q120 155 155 260 Q255 215 220 95Z" fill="url(#leafLight)" filter="url(#sh)"/>
+    <path d="M460 195 Q560 220 630 315 Q515 295 460 195Z" fill="url(#leaf)" filter="url(#sh)"/>
+    <g stroke="#6d4c30" stroke-width="6" fill="none">
+      <path d="M350 140 L315 260"/>
+      <path d="M390 165 L415 280"/>
+      <path d="M435 185 L495 305"/>
+      <path d="M365 155 L360 360"/>
+    </g>
+    <g filter="url(#sh)">
+      <ellipse cx="305" cy="300" rx="68" ry="76" fill="url(#lyc)"/>
+      <ellipse cx="425" cy="315" rx="70" ry="78" fill="url(#lyc)"/>
+      <ellipse cx="505" cy="355" rx="64" ry="72" fill="url(#lyc)"/>
+      <ellipse cx="365" cy="405" rx="74" ry="82" fill="url(#lyc)"/>
+      <circle cx="282" cy="272" r="14" fill="#ffa8a8" opacity="0.35"/>
+      <circle cx="402" cy="285" r="14" fill="#ffa8a8" opacity="0.35"/>
+      <circle cx="340" cy="370" r="16" fill="#ffa8a8" opacity="0.35"/>
+    </g>
+    
+</svg>

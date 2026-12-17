@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e4f6d8"/>
+      <stop offset="65%" stop-color="#6fb462"/>
+      <stop offset="100%" stop-color="#284623"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.82" cy="0.18" r="0.45">
+      <stop offset="0%" stop-color="#fef9c3" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#fef9c3" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0f2410" flood-opacity="0.32"/>
+    </filter>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58b847"/>
+      <stop offset="55%" stop-color="#2e7d32"/>
+      <stop offset="100%" stop-color="#1b4d20"/>
+    </linearGradient>
+    <linearGradient id="leafLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#84d957"/>
+      <stop offset="100%" stop-color="#338a36"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <rect width="800" height="600" fill="url(#sun)"/>
+  <circle cx="130" cy="110" r="55" fill="#ffffff" opacity="0.08"/>
+  <circle cx="670" cy="170" r="85" fill="#fef08a" opacity="0.11"/>
+  <ellipse cx="400" cy="545" rx="340" ry="70" fill="#1e3c1b" opacity="0.6"/>
+  
+    <defs>
+      <radialGradient id="curd" cx="0.4" cy="0.35" r="0.65">
+        <stop offset="0%" stop-color="#ffffff"/>
+        <stop offset="70%" stop-color="#f5f1e6"/>
+        <stop offset="100%" stop-color="#d8d1be"/>
+      </radialGradient>
+    </defs>
+    <g filter="url(#sh)">
+      <path d="M180 350 Q120 190 270 150 Q310 290 280 430 Z" fill="url(#leaf)"/>
+      <path d="M620 350 Q680 190 530 150 Q490 290 520 430 Z" fill="url(#leaf)"/>
+      <path d="M230 440 Q190 510 380 510 Q320 420 230 440 Z" fill="url(#leafLight)"/>
+      <path d="M570 440 Q610 510 420 510 Q480 420 570 440 Z" fill="url(#leafLight)"/>
+      <circle cx="400" cy="320" r="145" fill="url(#curd)"/>
+      <circle cx="340" cy="275" r="58" fill="url(#curd)"/>
+      <circle cx="455" cy="280" r="56" fill="url(#curd)"/>
+      <circle cx="400" cy="240" r="60" fill="url(#curd)"/>
+      <circle cx="350" cy="355" r="56" fill="url(#curd)"/>
+      <circle cx="450" cy="355" r="56" fill="url(#curd)"/>
+      <circle cx="400" cy="320" r="62" fill="#ffffff"/>
+    </g>
+    
+</svg>

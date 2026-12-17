@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>কৃষি বাংলা | আধুনিক স্মার্ট কৃষি প্ল্যাটফর্ম ও মার্কেটপ্লেস</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- ১. টপ নেভিগেশন বার -->
+    <header class="navbar" id="topNavbar"></header>
+
+    <main>
+      <!-- হোম / হিরো সেকশন -->
+      <section class="hero" id="home"></section>
+
+      <!-- ২. ফসল ও চাষাবাদ গ্যালারি -->
+      <section class="section" id="crops"></section>
+
+      <!-- ৩. এআই রোগ নির্ণয় ও সমাধান (AI স্ক্যানার) -->
+      <section class="section section-alt" id="scanner"></section>
+
+      <!-- ৪. কৃষি মার্কেটপ্লেস ও লোকেশন-ভিত্তিক সার্চ -->
+      <section class="section" id="marketplace"></section>
+    </main>
+
+    <!-- ফুটার -->
+    <footer class="footer" id="siteFooter"></footer>
+
+    <!-- মডালসমূহ -->
+    <div class="modal-backdrop" id="cropModal" aria-hidden="true"></div>
+    <div class="modal-backdrop" id="authModal" aria-hidden="true"></div>
+    <div class="modal-backdrop" id="cameraModal" aria-hidden="true"></div>
+    <div class="modal-backdrop" id="contactModal" aria-hidden="true"></div>
+
+    <!-- নোটিফিকেশন টোস্ট -->
+    <div class="toast" id="toastBox" role="status" aria-live="polite"></div>
+
+    <!-- মডিউলার জাভাস্ক্রিপ্ট ফাইলসমূহ (অফলাইন ও অনলাইন দুই পরিবেশেই নির্বিঘ্নে চলে) -->
+    <script src="js/icons.js"></script>
+    <script src="js/data/locations.js"></script>
+    <script src="js/data/crops.js"></script>
+    <script src="js/data/diseases.js"></script>
+    <script src="js/data/marketplaceSeed.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

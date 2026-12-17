@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dcf4d4"/>
+      <stop offset="65%" stop-color="#5aa850"/>
+      <stop offset="100%" stop-color="#284623"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.82" cy="0.18" r="0.45">
+      <stop offset="0%" stop-color="#fde047" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#fde047" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0f2410" flood-opacity="0.32"/>
+    </filter>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58b847"/>
+      <stop offset="55%" stop-color="#2e7d32"/>
+      <stop offset="100%" stop-color="#1b4d20"/>
+    </linearGradient>
+    <linearGradient id="leafLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#84d957"/>
+      <stop offset="100%" stop-color="#338a36"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <rect width="800" height="600" fill="url(#sun)"/>
+  <circle cx="130" cy="110" r="55" fill="#ffffff" opacity="0.08"/>
+  <circle cx="670" cy="170" r="85" fill="#fef08a" opacity="0.11"/>
+  <ellipse cx="400" cy="545" rx="340" ry="70" fill="#1e3c1b" opacity="0.6"/>
+  
+    <g stroke="#4b8b3b" stroke-width="11" stroke-linecap="round">
+      <line x1="250" y1="530" x2="270" y2="95"/>
+      <line x1="340" y1="530" x2="345" y2="75"/>
+      <line x1="430" y1="530" x2="425" y2="80"/>
+      <line x1="520" y1="530" x2="500" y2="105"/>
+    </g>
+    <g fill="url(#leafLight)" filter="url(#sh)">
+      <path d="M265 200 Q180 175 160 225 Q215 245 265 200Z"/>
+      <path d="M268 300 Q175 280 155 335 Q215 350 268 300Z"/>
+      <path d="M345 160 Q260 135 240 185 Q295 205 345 160Z"/>
+      <path d="M345 255 Q435 230 450 280 Q395 300 345 255Z"/>
+      <path d="M425 180 Q515 155 535 205 Q475 225 425 180Z"/>
+      <path d="M505 250 Q595 225 615 275 Q555 295 505 250Z"/>
+    </g>
+    <path d="M230 430 Q400 455 550 430 L565 470 Q400 495 215 470 Z" fill="#d9a54c" filter="url(#sh)"/>
+    
+</svg>

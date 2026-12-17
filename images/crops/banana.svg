@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e4f6d4"/>
+      <stop offset="65%" stop-color="#81bf6c"/>
+      <stop offset="100%" stop-color="#284623"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.82" cy="0.18" r="0.45">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#fef08a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0f2410" flood-opacity="0.32"/>
+    </filter>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58b847"/>
+      <stop offset="55%" stop-color="#2e7d32"/>
+      <stop offset="100%" stop-color="#1b4d20"/>
+    </linearGradient>
+    <linearGradient id="leafLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#84d957"/>
+      <stop offset="100%" stop-color="#338a36"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <rect width="800" height="600" fill="url(#sun)"/>
+  <circle cx="130" cy="110" r="55" fill="#ffffff" opacity="0.08"/>
+  <circle cx="670" cy="170" r="85" fill="#fef08a" opacity="0.11"/>
+  <ellipse cx="400" cy="545" rx="340" ry="70" fill="#1e3c1b" opacity="0.6"/>
+  
+    <defs>
+      <linearGradient id="ban" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#fff078"/>
+        <stop offset="50%" stop-color="#f7c927"/>
+        <stop offset="100%" stop-color="#c98a0c"/>
+      </linearGradient>
+    </defs>
+    <path d="M120 80 Q320 40 520 130 Q360 220 120 80Z" fill="url(#leaf)" filter="url(#sh)"/>
+    <path d="M450 50 Q660 80 730 220 Q560 210 450 50Z" fill="url(#leafLight)" filter="url(#sh)"/>
+    <path d="M395 40 L405 460" stroke="#4d7a2d" stroke-width="26" stroke-linecap="round"/>
+    <g filter="url(#sh)">
+      <path d="M395 160 C310 175 265 250 285 315 C315 280 355 240 400 205 Z" fill="url(#ban)"/>
+      <path d="M395 190 C305 215 255 300 285 370 C320 330 365 280 405 235 Z" fill="url(#ban)"/>
+      <path d="M405 160 C495 175 540 250 520 315 C490 280 445 240 400 205 Z" fill="url(#ban)"/>
+      <path d="M405 190 C500 215 550 300 520 370 C485 330 438 280 398 235 Z" fill="url(#ban)"/>
+      <path d="M398 245 C325 280 285 360 318 425 C350 385 385 335 410 290 Z" fill="url(#ban)"/>
+      <path d="M405 245 C480 280 520 360 488 425 C455 385 420 335 395 290 Z" fill="url(#ban)"/>
+      <path d="M402 455 Q422 505 402 535 Q382 505 402 455Z" fill="#7c2d42"/>
+    </g>
+    
+</svg>

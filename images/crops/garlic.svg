@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f6ea"/>
+      <stop offset="65%" stop-color="#8cb673"/>
+      <stop offset="100%" stop-color="#284623"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.82" cy="0.18" r="0.45">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#fef08a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0f2410" flood-opacity="0.32"/>
+    </filter>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58b847"/>
+      <stop offset="55%" stop-color="#2e7d32"/>
+      <stop offset="100%" stop-color="#1b4d20"/>
+    </linearGradient>
+    <linearGradient id="leafLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#84d957"/>
+      <stop offset="100%" stop-color="#338a36"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <rect width="800" height="600" fill="url(#sun)"/>
+  <circle cx="130" cy="110" r="55" fill="#ffffff" opacity="0.08"/>
+  <circle cx="670" cy="170" r="85" fill="#fef08a" opacity="0.11"/>
+  <ellipse cx="400" cy="545" rx="340" ry="70" fill="#1e3c1b" opacity="0.6"/>
+  
+    <defs>
+      <radialGradient id="gar" cx="0.38" cy="0.32" r="0.72">
+        <stop offset="0%" stop-color="#ffffff"/>
+        <stop offset="65%" stop-color="#f3ece0"/>
+        <stop offset="100%" stop-color="#cbbba8"/>
+      </radialGradient>
+    </defs>
+    <g filter="url(#sh)">
+      <path d="M385 130 Q400 205 335 260 C255 320 250 445 330 495 C390 525 420 525 480 495 C560 445 555 320 475 260 Q410 205 425 130 Z" fill="url(#gar)"/>
+      <path d="M405 200 Q345 345 360 505" stroke="#d5c6b6" stroke-width="4" fill="none"/>
+      <path d="M405 200 Q465 345 450 505" stroke="#d5c6b6" stroke-width="4" fill="none"/>
+      <path d="M405 185 L405 512" stroke="#e2d6c8" stroke-width="3" fill="none"/>
+      <ellipse cx="535" cy="465" rx="48" ry="34" fill="url(#gar)" transform="rotate(-25 535 465)"/>
+      <ellipse cx="265" cy="468" rx="45" ry="32" fill="url(#gar)" transform="rotate(20 265 468)"/>
+    </g>
+    
+</svg>
